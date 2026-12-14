@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+.RData
+*.tmp
+ci_report.json
+ci_report.md
+corpus_integrity_report.json
